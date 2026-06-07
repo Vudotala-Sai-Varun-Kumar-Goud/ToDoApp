@@ -1,29 +1,43 @@
 package com.example.todoapplication.ui.components
 
 import androidx.compose.foundation.layout.*
-import androidx.compose.material3.*
+import androidx.compose.material3.Card
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.example.todoapplication.R
 
 /**
  * rememberSaveable() is used for IMPORTANT UI state.
  * Example: Add Task draft should survive rotation.
+ *
+ * NOTE: Create this file ONLY if your project uses this composable.
  */
 @Composable
 fun RememberSaveableDemo_TaskDraft(
     modifier: Modifier = Modifier,
     onDraftChanged: (title: String, desc: String, priority: String) -> Unit
 ) {
-    var title by rememberSaveable { mutableStateOf("") }       // ✅ rememberSaveable()
-    var desc by rememberSaveable { mutableStateOf("") }        // ✅ rememberSaveable()
-    var priority by rememberSaveable { mutableStateOf("Normal") } // ✅ rememberSaveable()
+    var title by rememberSaveable { mutableStateOf("") }
+    var desc by rememberSaveable { mutableStateOf("") }
+    var priority by rememberSaveable { mutableStateOf("Normal") }
 
     Card(modifier = modifier.fillMaxWidth()) {
-        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(
+            modifier = Modifier.padding(12.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
 
-            Text("Add Task Draft (rememberSaveable)", style = MaterialTheme.typography.titleMedium)
+            Text(
+                text = stringResource(R.string.draft_title),
+                style = MaterialTheme.typography.titleMedium
+            )
 
             OutlinedTextField(
                 value = title,
@@ -31,7 +45,7 @@ fun RememberSaveableDemo_TaskDraft(
                     title = it
                     onDraftChanged(title, desc, priority)
                 },
-                label = { Text("Draft title") },
+                label = { Text(stringResource(R.string.draft_task_title)) },
                 modifier = Modifier.fillMaxWidth()
             )
 
@@ -41,7 +55,7 @@ fun RememberSaveableDemo_TaskDraft(
                     desc = it
                     onDraftChanged(title, desc, priority)
                 },
-                label = { Text("Draft description") },
+                label = { Text(stringResource(R.string.draft_task_description)) },
                 modifier = Modifier.fillMaxWidth(),
                 minLines = 2
             )
@@ -53,28 +67,30 @@ fun RememberSaveableDemo_TaskDraft(
                         priority = "Low"
                         onDraftChanged(title, desc, priority)
                     },
-                    label = { Text("Low") }
+                    label = { Text(stringResource(R.string.priority_low)) }
                 )
+
                 FilterChip(
                     selected = priority == "Normal",
                     onClick = {
                         priority = "Normal"
                         onDraftChanged(title, desc, priority)
                     },
-                    label = { Text("Normal") }
+                    label = { Text(stringResource(R.string.priority_normal)) }
                 )
+
                 FilterChip(
                     selected = priority == "High",
                     onClick = {
                         priority = "High"
                         onDraftChanged(title, desc, priority)
                     },
-                    label = { Text("High") }
+                    label = { Text(stringResource(R.string.priority_high)) }
                 )
             }
 
             Text(
-                text = "Note: This draft uses rememberSaveable(), so it survives rotation.",
+                text = stringResource(R.string.draft_note),
                 style = MaterialTheme.typography.bodySmall
             )
         }

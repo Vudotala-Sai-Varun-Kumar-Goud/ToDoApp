@@ -1,5 +1,6 @@
 package com.example.todoapplication.data.local
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
@@ -9,5 +10,12 @@ data class TaskEntity(
     val title: String,
     val description: String = "",
     val isDone: Boolean = false,
-    val createdAt: Long = System.currentTimeMillis()
+    val priority: String = "Normal",
+    val createdAt: Long = System.currentTimeMillis(),
+
+    @ColumnInfo(defaultValue = "NULL")
+    val dueDateTimeMillis: Long? = null,
+
+    @ColumnInfo(defaultValue = "0")
+    val reminderEnabled: Boolean = false
 )

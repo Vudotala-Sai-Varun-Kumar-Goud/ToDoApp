@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">ಟುಡೂ ಅಪ್ಲಿಕೇಶನ್</string>
+
+    <string name="title_tasks">ಕಾರ್ಯಗಳು</string>
+    <string name="title_completed">ಪೂರ್ಣಗೊಂಡವು</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್ಗಳು</string>
+    <string name="title_add_task">ಕಾರ್ಯ ಸೇರಿಸಿ / ಸಂಪಾದಿಸಿ</string>
+
+    <string name="empty_title">ಇನ್ನೂ ಯಾವುದೇ ಕಾರ್ಯಗಳಿಲ್ಲ</string>
+    <string name="empty_body">ನಿಮ್ಮ ಮೊದಲ ಕಾರ್ಯ ಸೇರಿಸಲು + ಒತ್ತಿರಿ.</string>
+
+    <string name="search_tasks">ಕಾರ್ಯಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="hide_completed">ಪೂರ್ಣಗೊಂಡವುಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="completed_hidden">ಪೂರ್ಣಗೊಂಡವುಗಳನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ</string>
+    <string name="clear">ಕ್ಲಿಯರ್</string>
+    <string name="priority">ಪ್ರಾಧಾನ್ಯತೆ</string>
+
+    <string name="priority_all">ಎಲ್ಲಾ</string>
+    <string name="priority_high">ಹೈ</string>
+    <string name="priority_normal">ಸಾಮಾನ್ಯ</string>
+    <string name="priority_low">ಕಡಿಮೆ</string>
+
+    <string name="task_title">ಕಾರ್ಯದ ಶೀರ್ಷಿಕೆ</string>
+    <string name="task_description">ಕಾರ್ಯದ ವಿವರಣೆ</string>
+    <string name="save">ಸೇವ್</string>
+    <string name="cancel">ರದ್ದು</string>
+
+    <string name="delete_task_title">ಕಾರ್ಯವನ್ನು ಅಳಿಸಬೇಕಾ?</string>
+    <string name="delete_task_message">ಈ ಕಾರ್ಯವನ್ನು ಖಚಿತವಾಗಿ ಅಳಿಸಲು ಬಯಸುತ್ತೀರಾ?</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+
+    <string name="task_deleted">ಕಾರ್ಯ ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="undo">ಹಿಂದಕ್ಕೆ ತರು</string>
+
+    <string name="dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+
+    <string name="filter_note">ಸೂಚನೆ: ಇದು remember() ಬಳಸುತ್ತದೆ, ಆದ್ದರಿಂದ ರೋಟೇಷನ್‌ನಲ್ಲಿ ರೀಸೆಟ್ ಆಗುತ್ತದೆ.</string>
+
+    <string name="draft_title">ಕಾರ್ಯ ಡ್ರಾಫ್ಟ್ (rememberSaveable)</string>
+    <string name="draft_task_description">ಡ್ರಾಫ್ಟ್ ವಿವರಣೆ</string>
+    <string name="draft_task_title">ಡ್ರಾಫ್ಟ್ ಶೀರ್ಷಿಕೆ</string>
+    <string name="draft_note">ಸೂಚನೆ: ಇದು rememberSaveable() ಬಳಸುತ್ತದೆ, ಆದ್ದರಿಂದ ರೋಟೇಷನ್‌ನಲ್ಲೂ ಉಳಿಯುತ್ತದೆ.</string>
+
+    <string name="edit_task">ಕಾರ್ಯ ಸಂಪಾದಿಸಿ</string>
+    <string name="delete_task">ಕಾರ್ಯ ಅಳಿಸಿ</string>
+
+    <string name="language">ಭಾಷೆ</string>
+    <string name="app_language">ಅ್ಯಪ್ ಭಾಷೆ</string>
+
+    <string name="use_device_language">ಸಾಧನದ ಭಾಷೆಯನ್ನು ಬಳಸಿ</string>
+    <string name="following_device_language">ಸಾಧನದ ಭಾಷೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅನುಸರಿಸುತ್ತಿದೆ</string>
+    <string name="language_fixed_to_selection">ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಭಾಷೆಗೆ ಸ್ಥಿರಗೊಳಿಸಲಾಗಿದೆ</string>
+
+
+        <string name="sort_newest">ಹೊಸದು ಮೊದಲು</string>
+        <string name="sort_oldest">ಹಳೆಯದು ಮೊದಲು</string>
+        <string name="sort_title_az">ಶೀರ್ಷಿಕೆ A–Z</string>
+        <string name="sort_priority_high">ಆದ್ಯತೆ: High ಮೊದಲು</string>
+
+
+        <string name="good_morning">ಶುಭೋದಯ</string>
+        <string name="good_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ</string>
+        <string name="good_evening">ಶುಭ ಸಂಜೆ</string>
+        <string name="good_night">ಶುಭ ರಾತ್ರಿ</string>
+
+    <string name="due_date">ಗಡುವು ದಿನಾಂಕ</string>
+    <string name="due_time">ಗಡುವು ಸಮಯ</string>
+    <string name="enable_reminder">ಜ್ಞಾಪನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="no_date_selected">ದಿನಾಂಕ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ</string>
+    <string name="no_time_selected">ಸಮಯ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ</string>
+    <string name="task_reminder_title">ಕಾರ್ಯದ ಜ್ಞಾಪನೆ</string>
+    <string name="task_due_now">ಈ ಕಾರ್ಯ ಈಗ ಗಡುವಿಗೆ ಬಂದಿದೆ</string>
+    <string name="task_reminder_channel_name">ಕಾರ್ಯ ಜ್ಞಾಪನೆಗಳು</string>
+    <string name="task_reminder_channel_desc">ವೇಳಾಪಟ್ಟಿ ಮಾಡಿರುವ ಕಾರ್ಯಗಳ ಸೂಚನೆಗಳು</string>
+
+
+    <string name="invalid_past_time">ಪ್ರಸ್ತುತ ಅಥವಾ ಭವಿಷ್ಯದ ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="invalid_past_datetime">ಹಿಂದಿನ ದಿನಾಂಕ ಮತ್ತು ಸಮಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗುವುದಿಲ್ಲ</string>
+
+
+
+
+
+
+
+        <!-- Task validations -->
+    <string name="error_title_required">ಶೀರ್ಷಿಕೆ ಅಗತ್ಯವಿದೆ</string>
+    <string name="error_title_min_length">ಶೀರ್ಷಿಕೆ ಕನಿಷ್ಠ 3 ಅಕ್ಷರಗಳು ಇರಬೇಕು</string>
+    <string name="error_description_too_long">ವಿವರಣೆ 200 ಅಕ್ಷರಗಳಿಗಿಂತ ಹೆಚ್ಚು ಇರಬಾರದು</string>
+
+    <string name="error_reminder_requires_datetime">ರಿಮೈಂಡರ್‌ಗಾಗಿ ದಿನಾಂಕ ಮತ್ತು ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+
+    <!-- Auth validations -->
+    <string name="error_name_required">ಹೆಸರು ಖಾಲಿಯಾಗಿರಬಾರದು</string>
+    <string name="error_name_min_length">ಹೆಸರು ಕನಿಷ್ಠ 3 ಅಕ್ಷರಗಳಿರಬೇಕು</string>
+    <string name="error_email_required">ಇಮೇಲ್ ಖಾಲಿಯಾಗಿರಬಾರದು</string>
+    <string name="error_invalid_email">ಸರಿಯಾದ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_password_required">ಪಾಸ್‌ವರ್ಡ್ ಖಾಲಿಯಾಗಿರಬಾರದು</string>
+    <string name="error_password_min_length">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳಿರಬೇಕು</string>
+    <string name="error_password_uppercase">ಕನಿಷ್ಠ 1 ದೊಡ್ಡ ಅಕ್ಷರ ಇರಬೇಕು</string>
+    <string name="error_password_lowercase">ಕನಿಷ್ಠ 1 ಸಣ್ಣ ಅಕ್ಷರ ಇರಬೇಕು</string>
+    <string name="error_password_digit">ಕನಿಷ್ಠ 1 ಸಂಖ್ಯೆ ಇರಬೇಕು</string>
+    <string name="error_password_special">ಕನಿಷ್ಠ 1 ವಿಶೇಷ ಚಿಹ್ನೆ ಇರಬೇಕು</string>
+    <string name="error_confirm_password_required">ದೃಢೀಕರಣ ಪಾಸ್‌ವರ್ಡ್ ಖಾಲಿಯಾಗಿರಬಾರದು</string>
+    <string name="error_password_mismatch">ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+
+
+
+
+    <string name="fix_validation_errors">ದಯವಿಟ್ಟು ಮಾನ್ಯತೆ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸಿ</string>
+    <string name="title_helper_text">ಸ್ಪಷ್ಟವಾದ ಕಾರ್ಯದ ಶೀರ್ಷಿಕೆಯನ್ನು ನಮೂದಿಸಿ</string>
+
+    <string name="title_login">ಲಾಗಿನ್</string>
+    <string name="title_register">ನೋಂದಣಿ</string>
+
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="error_invalid_login_credentials">ಅಮಾನ್ಯ ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್</string>
+
+
+    <string name="error_user_already_exists">ಈ ಇಮೇಲ್‌ನೊಂದಿಗೆ ಬಳಕೆದಾರ ಈಗಾಗಲೇ ಇದ್ದಾನೆ</string>
+</resources>

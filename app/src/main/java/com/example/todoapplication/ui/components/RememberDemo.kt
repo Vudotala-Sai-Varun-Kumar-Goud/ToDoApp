@@ -1,62 +1,57 @@
 package com.example.todoapplication.ui.components
 
-import androidx.compose.foundation.layout.*
-import androidx.compose.material3.*
-import androidx.compose.runtime.*
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.res.stringResource
+import com.example.todoapplication.R
 
-/**
- * remember() is used for TEMP UI state.
- * Example: Filter/search on tasks screen.
- * It will reset on configuration changes (rotation) and process recreation.
- */
 @Composable
 fun RememberDemo_FilterBar(
     modifier: Modifier = Modifier,
+    query: String,
+    hideCompleted: Boolean,
     onQueryChange: (String) -> Unit,
-    onHideCompletedChange: (Boolean) -> Unit
+    onHideCompletedChange: (Boolean) -> Unit,
+    onClear: () -> Unit
 ) {
-    var query by remember { mutableStateOf("") }              // ✅ remember()
-    var hideCompleted by remember { mutableStateOf(false) }   // ✅ remember()
+    Column(modifier = modifier) {
+        OutlinedTextField(
+            value = query,
+            onValueChange = onQueryChange,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = true,
+            placeholder = {
+                Text(text = stringResource(R.string.search_tasks))
+            }
+        )
 
-    Card(modifier = modifier.fillMaxWidth()) {
-        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-
-            OutlinedTextField(
-                value = query,
-                onValueChange = {
-                    query = it
-                    onQueryChange(it)
-                },
-                label = { Text("Search tasks") },
-                modifier = Modifier.fillMaxWidth()
-            )
-
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                AssistChip(
-                    onClick = {
-                        hideCompleted = !hideCompleted
-                        onHideCompletedChange(hideCompleted)
-                    },
-                    label = { Text(if (hideCompleted) "Completed hidden" else "Hide completed") }
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Checkbox(
+                    checked = hideCompleted,
+                    onCheckedChange = { onHideCompletedChange(it) }
                 )
-
-                AssistChip(
-                    onClick = {
-                        query = ""
-                        hideCompleted = false
-                        onQueryChange("")
-                        onHideCompletedChange(false)
-                    },
-                    label = { Text("Clear") }
-                )
+                Text(text = stringResource(R.string.hide_completed))
             }
 
-            Text(
-                text = "Note: This filter uses remember(), so it resets on rotation.",
-                style = MaterialTheme.typography.bodySmall
-            )
+            TextButton(onClick = onClear) {
+                Text(text = stringResource(R.string.clear))
+            }
         }
     }
 }

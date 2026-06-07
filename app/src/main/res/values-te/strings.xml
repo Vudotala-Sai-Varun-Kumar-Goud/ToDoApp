@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">టూడూ అప్లికేషన్</string>
+
+    <string name="title_tasks">పనులు</string>
+    <string name="title_completed">పూర్తైనవి</string>
+    <string name="title_settings">సెట్టింగ్స్</string>
+    <string name="title_add_task">పని జోడించండి / సవరించండి</string>
+
+    <string name="empty_title">ఇంకా పనులు లేవు</string>
+    <string name="empty_body">మీ మొదటి పనిని జోడించడానికి + నొక్కండి.</string>
+
+    <string name="search_tasks">పనులను శోధించండి</string>
+    <string name="hide_completed">పూర్తైనవిని దాచండి</string>
+    <string name="completed_hidden">పూర్తైనవి దాచబడ్డాయి</string>
+    <string name="clear">క్లియర్</string>
+    <string name="priority">ప్రాధాన్యత</string>
+
+    <string name="priority_all">అన్నీ</string>
+    <string name="priority_high">అధికం</string>
+    <string name="priority_normal">సాధారణం</string>
+    <string name="priority_low">తక్కువ</string>
+
+    <string name="task_title">పని శీర్షిక</string>
+    <string name="task_description">పని వివరణ</string>
+    <string name="save">సేవ్</string>
+    <string name="cancel">రద్దు</string>
+
+    <string name="delete_task_title">పని తొలగించాలా?</string>
+    <string name="delete_task_message">ఈ పనిని నిజంగా తొలగించాలనుకుంటున్నారా?</string>
+    <string name="delete">తొలగించండి</string>
+
+    <string name="task_deleted">పని తొలగించబడింది</string>
+    <string name="undo">రద్దు చేయండి</string>
+
+    <string name="dark_mode">డార్క్ మోడ్</string>
+
+    <string name="filter_note">గమనిక: ఇది remember() వాడుతుంది, కాబట్టి రొటేషన్‌లో రీసెట్ అవుతుంది.</string>
+
+    <string name="draft_title">పని డ్రాఫ్ట్ (rememberSaveable)</string>
+    <string name="draft_task_title">డ్రాఫ్ట్ శీర్షిక</string>
+    <string name="draft_task_description">డ్రాఫ్ట్ వివరణ</string>
+    <string name="draft_note">గమనిక: ఇది rememberSaveable() వాడుతుంది, కాబట్టి రొటేషన్ తర్వాత కూడా ఉంటుంది.</string>
+
+    <string name="edit_task">పని సవరించండి</string>
+    <string name="delete_task">పని తొలగించండి</string>
+
+    <string name="language">భాష</string>
+    <string name="app_language">యాప్ భాష</string>
+
+    <string name="use_device_language">డివైస్ భాషను ఉపయోగించండి</string>
+    <string name="following_device_language">డివైస్ భాషను ఆటోమేటిక్‌గా అనుసరిస్తోంది</string>
+    <string name="language_fixed_to_selection">మీ ఎంపిక చేసిన భాష స్థిరంగా అమలవుతోంది</string>
+
+
+
+        <string name="sort_newest">కొత్తవి ముందు</string>
+        <string name="sort_oldest">పాతవి ముందు</string>
+        <string name="sort_title_az">శీర్షిక A–Z</string>
+        <string name="sort_priority_high">ప్రాధాన్యత: High ముందుగా</string>
+
+
+        <string name="good_morning">శుభోదయం</string>
+        <string name="good_afternoon">శుభ మద్యాహ్నం</string>
+        <string name="good_evening">శుభ సాయంత్రం</string>
+        <string name="good_night">శుభ రాత్రి</string>
+
+
+    <string name="due_date">గడువు తేదీ</string>
+    <string name="due_time">గడువు సమయం</string>
+    <string name="enable_reminder">రిమైండర్ ప్రారంభించు</string>
+    <string name="no_date_selected">తేదీ ఎంచుకోలేదు</string>
+    <string name="no_time_selected">సమయం ఎంచుకోలేదు</string>
+    <string name="task_reminder_title">టాస్క్ రిమైండర్</string>
+    <string name="task_due_now">ఈ టాస్క్ ఇప్పుడు గడువు తేదీకి చేరుకుంది</string>
+    <string name="task_reminder_channel_name">టాస్క్ రిమైండర్లు</string>
+    <string name="task_reminder_channel_desc">షెడ్యూల్ చేసిన టాస్క్‌లకు నోటిఫికేషన్లు</string>
+
+    <string name="invalid_past_time">ప్రస్తుతం లేదా భవిష్యత్ సమయాన్ని ఎంచుకోండి</string>
+    <string name="invalid_past_datetime">గత తేదీ మరియు సమయాన్ని ఎంచుకోలేరు</string>
+
+
+        <string name="error_title_required">శీర్షిక అవసరం</string>
+        <string name="error_title_min_length">శీర్షిక కనీసం 3 అక్షరాలు ఉండాలి</string>
+        <string name="error_description_too_long">వివరణ 200 అక్షరాల కంటే ఎక్కువ ఉండకూడదు</string>
+        <string name="error_reminder_requires_datetime">రిమైండర్ కోసం తేదీ మరియు సమయం ఎంచుకోండి</string>
+        <string name="fix_validation_errors">దయచేసి తప్పులను సరిచేయండి</string>
+        <string name="title_helper_text">స్పష్టమైన టాస్క్ శీర్షిక ఇవ్వండి</string>
+
+
+
+
+    <!-- Auth validations -->
+    <string name="error_name_required">పేరు ఖాళీగా ఉండకూడదు</string>
+    <string name="error_name_min_length">పేరు కనీసం 3 అక్షరాలు ఉండాలి</string>
+    <string name="error_email_required">ఇమెయిల్ ఖాళీగా ఉండకూడదు</string>
+    <string name="error_invalid_email">సరైన ఇమెయిల్ చిరునామాను నమోదు చేయండి</string>
+    <string name="error_password_required">పాస్‌వర్డ్ ఖాళీగా ఉండకూడదు</string>
+    <string name="error_password_min_length">పాస్‌వర్డ్ కనీసం 8 అక్షరాలు ఉండాలి</string>
+    <string name="error_password_uppercase">కనీసం 1 పెద్ద అక్షరం ఉండాలి</string>
+    <string name="error_password_lowercase">కనీసం 1 చిన్న అక్షరం ఉండాలి</string>
+    <string name="error_password_digit">కనీసం 1 సంఖ్య ఉండాలి</string>
+    <string name="error_password_special">కనీసం 1 ప్రత్యేక అక్షరం ఉండాలి</string>
+    <string name="error_confirm_password_required">దృవీకరణ పాస్‌వర్డ్ ఖాళీగా ఉండకూడదు</string>
+    <string name="error_password_mismatch">పాస్‌వర్డ్లు సరిపోలడం లేదు</string>
+
+
+    <string name="title_login">లాగిన్</string>
+    <string name="title_register">నమోదు</string>
+
+    <string name="logout">లాగ్ అవుట్</string>
+    <string name="error_invalid_login_credentials">చెల్లని ఇమెయిల్ లేదా పాస్‌వర్డ్</string>
+
+    <string name="error_user_already_exists">ఈ ఇమెయిల్‌తో వినియోగదారు ఇప్పటికే ఉన్నారు</string>
+</resources>
